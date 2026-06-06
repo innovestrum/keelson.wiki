@@ -1,6 +1,6 @@
 # keelson — Distribution & Registry
 
-Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-05._
+Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-07._
 
 keelson ships in three forms, so it lives in two ecosystems:
 - a Claude Code **plugin** (`.claude-plugin/plugin.json`)
@@ -26,6 +26,9 @@ keelson ships in three forms, so it lives in two ecosystems:
 | [claudecodecommands.directory](https://claudecodecommands.directory) | Plugin-tagged listing | Submitted |
 | [skillmatic-ai/awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills/pull/101) | Awesome-list | PR #101 open — awaiting merge |
 | [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills/pull/22) | Awesome-list | PR #22 open — awaiting merge |
+| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills/pull/343) (9k★) | Awesome-list | PR #343 open — awaiting merge |
+| [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/pull/270) (5k★) | Awesome-list | PR #270 open — awaiting merge |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (45k★) | Awesome-list | **Blocked until 2026-06-10** — issue-form only (no PR/CLI); requires repo >1 week old (first commit 2026-06-03) |
 
 ### Installing once approved
 - **Anthropic community:** `/plugin marketplace add anthropics/claude-plugins-community` then `/plugin install keelson@claude-community`
@@ -36,7 +39,14 @@ keelson ships in three forms, so it lives in two ecosystems:
 - **[claudemarketplaces.com](https://claudemarketplaces.com)** — no submit flow; auto-curated by stars/installs/votes (may auto-index the public repo over time).
 - **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Anthropic-curated at its discretion; there is no application process.
 
+## Researched but not pursued (poor fit / no PR path)
+- **kyrolabs/awesome-agents** (2.4k★) — frameworks to *build* agents (LangChain/AutoGen), not coding-agent skills. Poor fit.
+- **VoltAgent/awesome-agent-skills** (24k★) & **travisvn/awesome-claude-skills** (13k★) — both require proven community adoption / social-proof and reject brand-new or self-promotional skills; revisit once keelson has external usage.
+- **ComposioHQ/awesome-claude-skills** (63k★), **ComposioHQ/awesome-claude-plugins** (1.7k★), **sickn33/antigravity-awesome-skills** (39k★) — monorepos: require contributing a full skill/plugin *folder*, not a list line. Available if wanted.
+- Stale/archived (skip): karanb192, ccplugins, sorrycc, Ischca, tairov (archived). Auto-curated (no PR): quemsah, claudemarketplaces.com.
+
 ## Maintenance notes
-- The two GitHub awesome-list PRs await a maintainer merge (out of our hands).
+- The GitHub awesome-list PRs await a maintainer merge (out of our hands).
+- **hesreallyhim/awesome-claude-code** submission is gated to **2026-06-10** (repo must be >1 week old) and **must be filed by a human via the github.com issue form** — programmatic/`gh` submissions are auto-closed with penalties. Pre-filled field values are staged for the maintainer.
 - agentskill.sh and ClaudePluginHub auto-discover public GitHub plugin/skill repos over time, even without a submission.
 - agensi.io listings are **free**; Creator Mode is enabled on the InnoVestrum agensi account.
