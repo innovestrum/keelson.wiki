@@ -1,6 +1,6 @@
 # keelson — Distribution & Registry
 
-Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-07._
+Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-07 (b)._
 
 keelson ships in three forms, so it lives in two ecosystems:
 - a Claude Code **plugin** (`.claude-plugin/plugin.json`)
@@ -28,7 +28,12 @@ keelson ships in three forms, so it lives in two ecosystems:
 | [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills/pull/22) | Awesome-list | PR #22 open — awaiting merge |
 | [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills/pull/343) (9k★) | Awesome-list | PR #343 open — awaiting merge |
 | [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/pull/270) (5k★) | Awesome-list | PR #270 open — awaiting merge |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (45k★) | Awesome-list | **Blocked until 2026-06-10** — issue-form only (no PR/CLI); requires repo >1 week old (first commit 2026-06-03) |
+| [jqueryscript/awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code/pull/366) (409★) | Awesome-list | PR #366 open — awaiting merge |
+| [GetBindu/awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills/pull/58) (123★) | Awesome-list | PR #58 open — awaiting merge |
+| [Chat2AnyLLM/awesome-claude-plugins](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/49) (102★) | Auto-gen registry | PR #49 to source `awesome-repo-configs` — awaiting merge |
+| [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills/pull/29) (76★) | Awesome-list | PR #29 open — awaiting merge |
+| [jmanhype/awesome-claude-code](https://github.com/jmanhype/awesome-claude-code/pull/52) (20★) | Awesome-list | PR #52 open — awaiting merge |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (45k★) | Awesome-list | **Scheduled 2026-06-10** — issue-form only (no PR/CLI), human-submit; reminder set |
 
 ### Installing once approved
 - **Anthropic community:** `/plugin marketplace add anthropics/claude-plugins-community` then `/plugin install keelson@claude-community`
@@ -43,6 +48,7 @@ keelson ships in three forms, so it lives in two ecosystems:
 - **kyrolabs/awesome-agents** (2.4k★) — frameworks to *build* agents (LangChain/AutoGen), not coding-agent skills. Poor fit.
 - **VoltAgent/awesome-agent-skills** (24k★) & **travisvn/awesome-claude-skills** (13k★) — both require proven community adoption / social-proof and reject brand-new or self-promotional skills; revisit once keelson has external usage.
 - **ComposioHQ/awesome-claude-skills** (63k★), **ComposioHQ/awesome-claude-plugins** (1.7k★), **sickn33/antigravity-awesome-skills** (39k★) — monorepos: require contributing a full skill/plugin *folder*, not a list line. Available if wanted.
+- **GiladShoham/awesome-claude-plugins** (50★) — marketplace whose `validate-plugins.sh` requires a *local* `plugins/<name>/` copy with `hooks/agents/commands` subdirs; keelson is skills-only, so a local copy would be non-functional + a stale duplicate. Skipped.
 - Stale/archived (skip): karanb192, ccplugins, sorrycc, Ischca, tairov (archived). Auto-curated (no PR): quemsah, claudemarketplaces.com.
 
 ## Maintenance notes
