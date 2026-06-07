@@ -1,6 +1,6 @@
 # keelson — Distribution & Registry
 
-Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-07 (b)._
+Where **keelson** is published, with status, links, and how to install from each. _Last updated: 2026-06-07 (c)._
 
 keelson ships in three forms, so it lives in two ecosystems:
 - a Claude Code **plugin** (`.claude-plugin/plugin.json`)
@@ -25,12 +25,12 @@ keelson ships in three forms, so it lives in two ecosystems:
 | [agensi.io](https://www.agensi.io) | Agent Skills (×2, free) | Submitted — pending review (24–48h) |
 | [claudecodecommands.directory](https://claudecodecommands.directory) | Plugin-tagged listing | Submitted |
 | [skillmatic-ai/awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills/pull/101) | Awesome-list | PR #101 open — awaiting merge |
-| [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills/pull/22) | Awesome-list | PR #22 open — awaiting merge |
+| [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills/pull/22) | Awesome-list | **Merged** ✅ (PR #22) |
 | [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills/pull/343) (9k★) | Awesome-list | PR #343 open — awaiting merge |
 | [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/pull/270) (5k★) | Awesome-list | PR #270 open — awaiting merge |
 | [jqueryscript/awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code/pull/366) (409★) | Awesome-list | PR #366 open — awaiting merge |
 | [GetBindu/awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills/pull/58) (123★) | Awesome-list | PR #58 open — awaiting merge |
-| [Chat2AnyLLM/awesome-claude-plugins](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/49) (102★) | Auto-gen registry | PR #49 to source `awesome-repo-configs` — awaiting merge |
+| [Chat2AnyLLM/awesome-claude-plugins](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/49) (102★) | Auto-gen registry | **Merged** ✅ (PR #49 to source `awesome-repo-configs`; bot check passed) — indexes on next regen |
 | [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills/pull/29) (76★) | Awesome-list | PR #29 open — awaiting merge |
 | [jmanhype/awesome-claude-code](https://github.com/jmanhype/awesome-claude-code/pull/52) (20★) | Awesome-list | PR #52 open — awaiting merge |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (45k★) | Awesome-list | **Scheduled 2026-06-10** — issue-form only (no PR/CLI), human-submit; reminder set |
